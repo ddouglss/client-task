@@ -1,11 +1,11 @@
-package com.doug.service.tasks;
+package com.doug.service.tasks.controller;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class HelloWordController {
+public class HelloWorldController {
 
     @Value("${message: Hello default}")
     private String message;
